@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+
+actor Mahasiswa
+
+rectangle "Student Task Tracker" {
+  usecase "Mengelola Kolaborasi Tugas" as UC1
+  usecase "Generate Kode Tugas" as UC2
+  usecase "Import Tugas via Kode" as UC3
+}
+
+Mahasiswa --> UC1
+UC1 ..> UC2 : <<include>>
+UC1 ..> UC3 : <<include>>
+
+@enduml

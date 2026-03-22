@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+
+actor Mahasiswa
+
+rectangle "Student Task Tracker" {
+  usecase "Mengelola Prioritas Tugas" as UC1
+  usecase "Input Deadline" as UC2
+  usecase "Input Bobot SKS" as UC3
+  usecase "Input Tingkat Kesulitan" as UC4
+}
+
+Mahasiswa --> UC1
+UC1 ..> UC2 : <<include>>
+UC1 ..> UC3 : <<include>>
+UC1 ..> UC4 : <<include>>
+
+@enduml
